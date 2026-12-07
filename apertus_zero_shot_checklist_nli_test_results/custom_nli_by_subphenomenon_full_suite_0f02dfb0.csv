@@ -1,0 +1,10 @@
+﻿subphenomenon,n,accuracy,invalid_n,macro_f1_valid
+Active/passive paraphrases,54.0,0.9629629629629629,0.0,0.9628482972136222
+Adding or removing negation,56.0,0.8214285714285714,0.0,0.6161616161616162
+"Agent, patient, recipient and experiencer",58.0,0.9827586206896551,0.0,0.9665831244778613
+Changing quantifier force,56.0,0.5,0.0,0.3333333333333333
+Changing who performs or receives an action,56.0,0.8928571428571429,0.0,0.5944086021505376
+Different expressions of the same negation,54.0,0.9814814814814815,0.0,0.9814671814671815
+Equivalent quantifier expressions,54.0,0.6666666666666666,0.0,0.5555555555555555
+Positive and negative propositions,58.0,1.0,0.0,1.0
+"Universal, existential, negative and numerical quantifiers",58.0,0.8275862068965517,0.0,0.627906976744186

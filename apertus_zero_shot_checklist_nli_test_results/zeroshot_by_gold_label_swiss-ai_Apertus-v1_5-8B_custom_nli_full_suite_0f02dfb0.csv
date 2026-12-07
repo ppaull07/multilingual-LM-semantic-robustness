@@ -1,0 +1,4 @@
+gold_label,accuracy,n,ci_low,ci_high
+entailment,0.994,168,0.9821,1.0
+contradiction,0.9464,168,0.9048,0.9762
+neutral,0.6071,168,0.5298,0.6845
