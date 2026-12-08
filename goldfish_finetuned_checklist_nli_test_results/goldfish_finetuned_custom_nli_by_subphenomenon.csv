@@ -1,0 +1,10 @@
+subphenomenon,accuracy,n,ci_low,ci_high
+Different expressions of the same negation,1.0,54,0.9336,1.0
+"Universal, existential, negative and numerical quantifiers",0.8276,58,0.7241,0.9138
+Adding or removing negation,0.8214,56,0.7143,0.9107
+Equivalent quantifier expressions,0.6111,54,0.4815,0.7407
+Positive and negative propositions,0.5172,58,0.3966,0.6379
+Changing who performs or receives an action,0.5,56,0.375,0.625
+Changing quantifier force,0.5,56,0.375,0.625
+Active/passive paraphrases,0.3333,54,0.2037,0.463
+"Agent, patient, recipient and experiencer",0.1724,58,0.0862,0.2759

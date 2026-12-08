@@ -1,0 +1,4 @@
+phenomenon,accuracy,n,ci_low,ci_high
+Negation,0.7738,168,0.7083,0.8393
+Quantifiers,0.6488,168,0.5714,0.7202
+Semantic roles,0.3333,168,0.2619,0.4048

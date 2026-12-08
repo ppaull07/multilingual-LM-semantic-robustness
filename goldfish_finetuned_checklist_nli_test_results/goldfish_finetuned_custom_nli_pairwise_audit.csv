@@ -1,0 +1,166 @@
+pair_id,phenomenon,subphenomenon,test_type,id_1,id_2,gold_1,gold_2,pred_1,pred_2,correct_1,correct_2,both_correct,both_wrong,one_correct,prediction_changed
+NEG_DIR_001,Negation,Adding or removing negation,DIR,NLI_0113,NLI_0114,entailment,contradiction,entailment,contradiction,1,1,1,0,0,1
+NEG_DIR_002,Negation,Adding or removing negation,DIR,NLI_0115,NLI_0116,entailment,contradiction,entailment,contradiction,1,1,1,0,0,1
+NEG_DIR_003,Negation,Adding or removing negation,DIR,NLI_0117,NLI_0118,entailment,contradiction,entailment,contradiction,1,1,1,0,0,1
+NEG_DIR_004,Negation,Adding or removing negation,DIR,NLI_0119,NLI_0120,entailment,contradiction,entailment,contradiction,1,1,1,0,0,1
+NEG_DIR_005,Negation,Adding or removing negation,DIR,NLI_0121,NLI_0122,entailment,contradiction,entailment,contradiction,1,1,1,0,0,1
+NEG_DIR_006,Negation,Adding or removing negation,DIR,NLI_0123,NLI_0124,entailment,contradiction,entailment,contradiction,1,1,1,0,0,1
+NEG_DIR_007,Negation,Adding or removing negation,DIR,NLI_0125,NLI_0126,entailment,contradiction,entailment,contradiction,1,1,1,0,0,1
+NEG_DIR_008,Negation,Adding or removing negation,DIR,NLI_0127,NLI_0128,entailment,contradiction,entailment,contradiction,1,1,1,0,0,1
+NEG_DIR_009,Negation,Adding or removing negation,DIR,NLI_0129,NLI_0130,entailment,contradiction,entailment,contradiction,1,1,1,0,0,1
+NEG_DIR_010,Negation,Adding or removing negation,DIR,NLI_0131,NLI_0132,contradiction,entailment,contradiction,entailment,1,1,1,0,0,1
+NEG_DIR_011,Negation,Adding or removing negation,DIR,NLI_0133,NLI_0134,contradiction,entailment,contradiction,entailment,1,1,1,0,0,1
+NEG_DIR_012,Negation,Adding or removing negation,DIR,NLI_0135,NLI_0136,contradiction,entailment,contradiction,entailment,1,1,1,0,0,1
+NEG_DIR_013,Negation,Adding or removing negation,DIR,NLI_0137,NLI_0138,contradiction,entailment,contradiction,entailment,1,1,1,0,0,1
+NEG_DIR_014,Negation,Adding or removing negation,DIR,NLI_0139,NLI_0140,contradiction,entailment,contradiction,entailment,1,1,1,0,0,1
+NEG_DIR_015,Negation,Adding or removing negation,DIR,NLI_0141,NLI_0142,contradiction,entailment,contradiction,entailment,1,1,1,0,0,1
+NEG_DIR_016,Negation,Adding or removing negation,DIR,NLI_0143,NLI_0144,contradiction,entailment,contradiction,entailment,1,1,1,0,0,1
+NEG_DIR_017,Negation,Adding or removing negation,DIR,NLI_0145,NLI_0146,contradiction,entailment,contradiction,entailment,1,1,1,0,0,1
+NEG_DIR_018,Negation,Adding or removing negation,DIR,NLI_0147,NLI_0148,contradiction,entailment,contradiction,entailment,1,1,1,0,0,1
+NEG_DIR_019,Negation,Adding or removing negation,DIR,NLI_0149,NLI_0150,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+NEG_DIR_020,Negation,Adding or removing negation,DIR,NLI_0151,NLI_0152,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+NEG_DIR_021,Negation,Adding or removing negation,DIR,NLI_0153,NLI_0154,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+NEG_DIR_022,Negation,Adding or removing negation,DIR,NLI_0155,NLI_0156,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+NEG_DIR_023,Negation,Adding or removing negation,DIR,NLI_0157,NLI_0158,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+NEG_DIR_024,Negation,Adding or removing negation,DIR,NLI_0159,NLI_0160,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+NEG_DIR_025,Negation,Adding or removing negation,DIR,NLI_0161,NLI_0162,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+NEG_DIR_026,Negation,Adding or removing negation,DIR,NLI_0163,NLI_0164,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+NEG_DIR_027,Negation,Adding or removing negation,DIR,NLI_0165,NLI_0166,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+NEG_DIR_028,Negation,Adding or removing negation,DIR,NLI_0167,NLI_0168,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+NEG_INV_001,Negation,Different expressions of the same negation,INV,NLI_0059,NLI_0060,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+NEG_INV_002,Negation,Different expressions of the same negation,INV,NLI_0061,NLI_0062,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+NEG_INV_003,Negation,Different expressions of the same negation,INV,NLI_0063,NLI_0064,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+NEG_INV_004,Negation,Different expressions of the same negation,INV,NLI_0065,NLI_0066,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+NEG_INV_005,Negation,Different expressions of the same negation,INV,NLI_0067,NLI_0068,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+NEG_INV_006,Negation,Different expressions of the same negation,INV,NLI_0069,NLI_0070,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+NEG_INV_007,Negation,Different expressions of the same negation,INV,NLI_0071,NLI_0072,neutral,neutral,neutral,neutral,1,1,1,0,0,0
+NEG_INV_008,Negation,Different expressions of the same negation,INV,NLI_0073,NLI_0074,neutral,neutral,neutral,neutral,1,1,1,0,0,0
+NEG_INV_009,Negation,Different expressions of the same negation,INV,NLI_0075,NLI_0076,neutral,neutral,neutral,neutral,1,1,1,0,0,0
+NEG_INV_010,Negation,Different expressions of the same negation,INV,NLI_0077,NLI_0078,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+NEG_INV_011,Negation,Different expressions of the same negation,INV,NLI_0079,NLI_0080,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+NEG_INV_012,Negation,Different expressions of the same negation,INV,NLI_0081,NLI_0082,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+NEG_INV_013,Negation,Different expressions of the same negation,INV,NLI_0083,NLI_0084,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+NEG_INV_014,Negation,Different expressions of the same negation,INV,NLI_0085,NLI_0086,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+NEG_INV_015,Negation,Different expressions of the same negation,INV,NLI_0087,NLI_0088,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+NEG_INV_016,Negation,Different expressions of the same negation,INV,NLI_0089,NLI_0090,neutral,neutral,neutral,neutral,1,1,1,0,0,0
+NEG_INV_017,Negation,Different expressions of the same negation,INV,NLI_0091,NLI_0092,neutral,neutral,neutral,neutral,1,1,1,0,0,0
+NEG_INV_018,Negation,Different expressions of the same negation,INV,NLI_0093,NLI_0094,neutral,neutral,neutral,neutral,1,1,1,0,0,0
+NEG_INV_019,Negation,Different expressions of the same negation,INV,NLI_0095,NLI_0096,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+NEG_INV_020,Negation,Different expressions of the same negation,INV,NLI_0097,NLI_0098,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+NEG_INV_021,Negation,Different expressions of the same negation,INV,NLI_0099,NLI_0100,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+NEG_INV_022,Negation,Different expressions of the same negation,INV,NLI_0101,NLI_0102,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+NEG_INV_023,Negation,Different expressions of the same negation,INV,NLI_0103,NLI_0104,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+NEG_INV_024,Negation,Different expressions of the same negation,INV,NLI_0105,NLI_0106,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+NEG_INV_025,Negation,Different expressions of the same negation,INV,NLI_0107,NLI_0108,neutral,neutral,neutral,neutral,1,1,1,0,0,0
+NEG_INV_026,Negation,Different expressions of the same negation,INV,NLI_0109,NLI_0110,neutral,neutral,neutral,neutral,1,1,1,0,0,0
+NEG_INV_027,Negation,Different expressions of the same negation,INV,NLI_0111,NLI_0112,neutral,neutral,neutral,neutral,1,1,1,0,0,0
+QNT_DIR_001,Quantifiers,Changing quantifier force,DIR,NLI_0281,NLI_0282,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_002,Quantifiers,Changing quantifier force,DIR,NLI_0283,NLI_0284,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_003,Quantifiers,Changing quantifier force,DIR,NLI_0285,NLI_0286,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_004,Quantifiers,Changing quantifier force,DIR,NLI_0287,NLI_0288,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_005,Quantifiers,Changing quantifier force,DIR,NLI_0289,NLI_0290,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_006,Quantifiers,Changing quantifier force,DIR,NLI_0291,NLI_0292,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_007,Quantifiers,Changing quantifier force,DIR,NLI_0293,NLI_0294,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_008,Quantifiers,Changing quantifier force,DIR,NLI_0295,NLI_0296,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_009,Quantifiers,Changing quantifier force,DIR,NLI_0297,NLI_0298,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_010,Quantifiers,Changing quantifier force,DIR,NLI_0299,NLI_0300,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_011,Quantifiers,Changing quantifier force,DIR,NLI_0301,NLI_0302,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_012,Quantifiers,Changing quantifier force,DIR,NLI_0303,NLI_0304,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_013,Quantifiers,Changing quantifier force,DIR,NLI_0305,NLI_0306,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_014,Quantifiers,Changing quantifier force,DIR,NLI_0307,NLI_0308,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_015,Quantifiers,Changing quantifier force,DIR,NLI_0309,NLI_0310,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_016,Quantifiers,Changing quantifier force,DIR,NLI_0311,NLI_0312,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_017,Quantifiers,Changing quantifier force,DIR,NLI_0313,NLI_0314,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_018,Quantifiers,Changing quantifier force,DIR,NLI_0315,NLI_0316,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_019,Quantifiers,Changing quantifier force,DIR,NLI_0317,NLI_0318,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_020,Quantifiers,Changing quantifier force,DIR,NLI_0319,NLI_0320,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_021,Quantifiers,Changing quantifier force,DIR,NLI_0321,NLI_0322,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_022,Quantifiers,Changing quantifier force,DIR,NLI_0323,NLI_0324,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_023,Quantifiers,Changing quantifier force,DIR,NLI_0325,NLI_0326,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_024,Quantifiers,Changing quantifier force,DIR,NLI_0327,NLI_0328,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_025,Quantifiers,Changing quantifier force,DIR,NLI_0329,NLI_0330,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_026,Quantifiers,Changing quantifier force,DIR,NLI_0331,NLI_0332,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_DIR_027,Quantifiers,Changing quantifier force,DIR,NLI_0333,NLI_0334,entailment,neutral,entailment,contradiction,1,0,0,0,1,1
+QNT_DIR_028,Quantifiers,Changing quantifier force,DIR,NLI_0335,NLI_0336,neutral,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_INV_001,Quantifiers,Equivalent quantifier expressions,INV,NLI_0227,NLI_0228,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+QNT_INV_002,Quantifiers,Equivalent quantifier expressions,INV,NLI_0229,NLI_0230,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+QNT_INV_003,Quantifiers,Equivalent quantifier expressions,INV,NLI_0231,NLI_0232,entailment,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_INV_004,Quantifiers,Equivalent quantifier expressions,INV,NLI_0233,NLI_0234,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+QNT_INV_005,Quantifiers,Equivalent quantifier expressions,INV,NLI_0235,NLI_0236,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+QNT_INV_006,Quantifiers,Equivalent quantifier expressions,INV,NLI_0237,NLI_0238,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+QNT_INV_007,Quantifiers,Equivalent quantifier expressions,INV,NLI_0239,NLI_0240,neutral,neutral,contradiction,contradiction,0,0,0,1,0,0
+QNT_INV_008,Quantifiers,Equivalent quantifier expressions,INV,NLI_0241,NLI_0242,neutral,neutral,contradiction,contradiction,0,0,0,1,0,0
+QNT_INV_009,Quantifiers,Equivalent quantifier expressions,INV,NLI_0243,NLI_0244,neutral,neutral,contradiction,contradiction,0,0,0,1,0,0
+QNT_INV_010,Quantifiers,Equivalent quantifier expressions,INV,NLI_0245,NLI_0246,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+QNT_INV_011,Quantifiers,Equivalent quantifier expressions,INV,NLI_0247,NLI_0248,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+QNT_INV_012,Quantifiers,Equivalent quantifier expressions,INV,NLI_0249,NLI_0250,entailment,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_INV_013,Quantifiers,Equivalent quantifier expressions,INV,NLI_0251,NLI_0252,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+QNT_INV_014,Quantifiers,Equivalent quantifier expressions,INV,NLI_0253,NLI_0254,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+QNT_INV_015,Quantifiers,Equivalent quantifier expressions,INV,NLI_0255,NLI_0256,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+QNT_INV_016,Quantifiers,Equivalent quantifier expressions,INV,NLI_0257,NLI_0258,neutral,neutral,contradiction,contradiction,0,0,0,1,0,0
+QNT_INV_017,Quantifiers,Equivalent quantifier expressions,INV,NLI_0259,NLI_0260,neutral,neutral,contradiction,contradiction,0,0,0,1,0,0
+QNT_INV_018,Quantifiers,Equivalent quantifier expressions,INV,NLI_0261,NLI_0262,neutral,neutral,contradiction,contradiction,0,0,0,1,0,0
+QNT_INV_019,Quantifiers,Equivalent quantifier expressions,INV,NLI_0263,NLI_0264,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+QNT_INV_020,Quantifiers,Equivalent quantifier expressions,INV,NLI_0265,NLI_0266,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+QNT_INV_021,Quantifiers,Equivalent quantifier expressions,INV,NLI_0267,NLI_0268,entailment,entailment,contradiction,entailment,0,1,0,0,1,1
+QNT_INV_022,Quantifiers,Equivalent quantifier expressions,INV,NLI_0269,NLI_0270,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+QNT_INV_023,Quantifiers,Equivalent quantifier expressions,INV,NLI_0271,NLI_0272,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+QNT_INV_024,Quantifiers,Equivalent quantifier expressions,INV,NLI_0273,NLI_0274,contradiction,contradiction,contradiction,contradiction,1,1,1,0,0,0
+QNT_INV_025,Quantifiers,Equivalent quantifier expressions,INV,NLI_0275,NLI_0276,neutral,neutral,contradiction,contradiction,0,0,0,1,0,0
+QNT_INV_026,Quantifiers,Equivalent quantifier expressions,INV,NLI_0277,NLI_0278,neutral,neutral,contradiction,contradiction,0,0,0,1,0,0
+QNT_INV_027,Quantifiers,Equivalent quantifier expressions,INV,NLI_0279,NLI_0280,neutral,neutral,contradiction,contradiction,0,0,0,1,0,0
+SRL_DIR_001,Semantic roles,Changing who performs or receives an action,DIR,NLI_0449,NLI_0450,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_002,Semantic roles,Changing who performs or receives an action,DIR,NLI_0451,NLI_0452,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_003,Semantic roles,Changing who performs or receives an action,DIR,NLI_0453,NLI_0454,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_004,Semantic roles,Changing who performs or receives an action,DIR,NLI_0455,NLI_0456,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_005,Semantic roles,Changing who performs or receives an action,DIR,NLI_0457,NLI_0458,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_006,Semantic roles,Changing who performs or receives an action,DIR,NLI_0459,NLI_0460,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_007,Semantic roles,Changing who performs or receives an action,DIR,NLI_0461,NLI_0462,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_008,Semantic roles,Changing who performs or receives an action,DIR,NLI_0463,NLI_0464,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_009,Semantic roles,Changing who performs or receives an action,DIR,NLI_0465,NLI_0466,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_010,Semantic roles,Changing who performs or receives an action,DIR,NLI_0467,NLI_0468,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_011,Semantic roles,Changing who performs or receives an action,DIR,NLI_0469,NLI_0470,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_012,Semantic roles,Changing who performs or receives an action,DIR,NLI_0471,NLI_0472,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_013,Semantic roles,Changing who performs or receives an action,DIR,NLI_0473,NLI_0474,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_014,Semantic roles,Changing who performs or receives an action,DIR,NLI_0475,NLI_0476,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_015,Semantic roles,Changing who performs or receives an action,DIR,NLI_0477,NLI_0478,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_016,Semantic roles,Changing who performs or receives an action,DIR,NLI_0479,NLI_0480,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_017,Semantic roles,Changing who performs or receives an action,DIR,NLI_0481,NLI_0482,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_018,Semantic roles,Changing who performs or receives an action,DIR,NLI_0483,NLI_0484,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_019,Semantic roles,Changing who performs or receives an action,DIR,NLI_0485,NLI_0486,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_020,Semantic roles,Changing who performs or receives an action,DIR,NLI_0487,NLI_0488,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_021,Semantic roles,Changing who performs or receives an action,DIR,NLI_0489,NLI_0490,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_022,Semantic roles,Changing who performs or receives an action,DIR,NLI_0491,NLI_0492,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_023,Semantic roles,Changing who performs or receives an action,DIR,NLI_0493,NLI_0494,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_024,Semantic roles,Changing who performs or receives an action,DIR,NLI_0495,NLI_0496,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_025,Semantic roles,Changing who performs or receives an action,DIR,NLI_0497,NLI_0498,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_026,Semantic roles,Changing who performs or receives an action,DIR,NLI_0499,NLI_0500,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_DIR_027,Semantic roles,Changing who performs or receives an action,DIR,NLI_0501,NLI_0502,entailment,contradiction,entailment,entailment,1,0,0,0,1,0
+SRL_DIR_028,Semantic roles,Changing who performs or receives an action,DIR,NLI_0503,NLI_0504,contradiction,entailment,entailment,entailment,0,1,0,0,1,0
+SRL_INV_001,Semantic roles,Active/passive paraphrases,INV,NLI_0395,NLI_0396,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+SRL_INV_002,Semantic roles,Active/passive paraphrases,INV,NLI_0397,NLI_0398,contradiction,contradiction,entailment,entailment,0,0,0,1,0,0
+SRL_INV_003,Semantic roles,Active/passive paraphrases,INV,NLI_0399,NLI_0400,neutral,neutral,entailment,entailment,0,0,0,1,0,0
+SRL_INV_004,Semantic roles,Active/passive paraphrases,INV,NLI_0401,NLI_0402,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+SRL_INV_005,Semantic roles,Active/passive paraphrases,INV,NLI_0403,NLI_0404,contradiction,contradiction,entailment,entailment,0,0,0,1,0,0
+SRL_INV_006,Semantic roles,Active/passive paraphrases,INV,NLI_0405,NLI_0406,neutral,neutral,entailment,entailment,0,0,0,1,0,0
+SRL_INV_007,Semantic roles,Active/passive paraphrases,INV,NLI_0407,NLI_0408,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+SRL_INV_008,Semantic roles,Active/passive paraphrases,INV,NLI_0409,NLI_0410,contradiction,contradiction,entailment,entailment,0,0,0,1,0,0
+SRL_INV_009,Semantic roles,Active/passive paraphrases,INV,NLI_0411,NLI_0412,neutral,neutral,entailment,entailment,0,0,0,1,0,0
+SRL_INV_010,Semantic roles,Active/passive paraphrases,INV,NLI_0413,NLI_0414,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+SRL_INV_011,Semantic roles,Active/passive paraphrases,INV,NLI_0415,NLI_0416,contradiction,contradiction,entailment,entailment,0,0,0,1,0,0
+SRL_INV_012,Semantic roles,Active/passive paraphrases,INV,NLI_0417,NLI_0418,neutral,neutral,entailment,entailment,0,0,0,1,0,0
+SRL_INV_013,Semantic roles,Active/passive paraphrases,INV,NLI_0419,NLI_0420,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+SRL_INV_014,Semantic roles,Active/passive paraphrases,INV,NLI_0421,NLI_0422,contradiction,contradiction,entailment,entailment,0,0,0,1,0,0
+SRL_INV_015,Semantic roles,Active/passive paraphrases,INV,NLI_0423,NLI_0424,neutral,neutral,entailment,contradiction,0,0,0,1,0,1
+SRL_INV_016,Semantic roles,Active/passive paraphrases,INV,NLI_0425,NLI_0426,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+SRL_INV_017,Semantic roles,Active/passive paraphrases,INV,NLI_0427,NLI_0428,contradiction,contradiction,entailment,entailment,0,0,0,1,0,0
+SRL_INV_018,Semantic roles,Active/passive paraphrases,INV,NLI_0429,NLI_0430,neutral,neutral,entailment,entailment,0,0,0,1,0,0
+SRL_INV_019,Semantic roles,Active/passive paraphrases,INV,NLI_0431,NLI_0432,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+SRL_INV_020,Semantic roles,Active/passive paraphrases,INV,NLI_0433,NLI_0434,contradiction,contradiction,entailment,entailment,0,0,0,1,0,0
+SRL_INV_021,Semantic roles,Active/passive paraphrases,INV,NLI_0435,NLI_0436,neutral,neutral,entailment,contradiction,0,0,0,1,0,1
+SRL_INV_022,Semantic roles,Active/passive paraphrases,INV,NLI_0437,NLI_0438,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+SRL_INV_023,Semantic roles,Active/passive paraphrases,INV,NLI_0439,NLI_0440,contradiction,contradiction,entailment,entailment,0,0,0,1,0,0
+SRL_INV_024,Semantic roles,Active/passive paraphrases,INV,NLI_0441,NLI_0442,neutral,neutral,entailment,entailment,0,0,0,1,0,0
+SRL_INV_025,Semantic roles,Active/passive paraphrases,INV,NLI_0443,NLI_0444,entailment,entailment,entailment,entailment,1,1,1,0,0,0
+SRL_INV_026,Semantic roles,Active/passive paraphrases,INV,NLI_0445,NLI_0446,contradiction,contradiction,entailment,entailment,0,0,0,1,0,0
+SRL_INV_027,Semantic roles,Active/passive paraphrases,INV,NLI_0447,NLI_0448,neutral,neutral,entailment,entailment,0,0,0,1,0,0
