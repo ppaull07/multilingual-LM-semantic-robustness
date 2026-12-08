@@ -1,0 +1,4 @@
+slice,behavior_acc,surface_baseline,layer0_probe,best_layer,best_probe_acc,best_selectivity,best_gap (probe-beh),final_layer12_probe,final_gap (probe-beh)
+xnli_standard_en,0.7613,0.4907,0.3493,12,0.756,0.4076,-0.0053,0.756,-0.0053
+xnli_high_overlap_en,0.7333,0.4267,0.3467,11,0.6967,0.3467,-0.0367,0.6933,-0.04
+hans_lexical_overlap_en,0.5,0.556,0.566,11,0.742,0.2573,0.242,0.724,0.224
